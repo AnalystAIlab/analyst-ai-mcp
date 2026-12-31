@@ -2,7 +2,7 @@
 
 Live user-perspective QA over MCP. AI analysts use your live web app, Android `.apk` build, or local dev server like a new customer, and return a ranked fix list with screenshots and ready-to-paste fix briefs directly inside your coding agent — with zero test scripts, zero SDK, and zero source-code upload.
 
-> This public repository hosts MCP registry metadata (`server.json`, `smithery.yaml`) and setup documentation only. The hosted testing service runs at [analyze.analyst.ai](https://analyze.analyst.ai/agents).
+> This public repository hosts MCP registry metadata (`server.json`, `smithery.yaml`) and setup documentation only. Documentation and guides live at [analyst.ai/agents/](https://analyst.ai/agents/), and the hosted testing service runs at `https://analyze.analyst.ai/mcp/auth`.
 
 ## Quick Start
 
@@ -20,15 +20,15 @@ npx -y @analyst-ai/cli mcp
 
 ### One-line setup guides by coding agent
 
-- [Claude Code](https://analyze.analyst.ai/agents/claude-code)
-- [Codex](https://analyze.analyst.ai/agents/codex)
-- [Cursor](https://analyze.analyst.ai/agents/cursor)
-- [Antigravity](https://analyze.analyst.ai/agents/antigravity)
-- [Lovable](https://analyze.analyst.ai/agents/lovable)
-- [Windsurf](https://analyze.analyst.ai/agents/windsurf)
-- [Replit](https://analyze.analyst.ai/agents/replit)
-- [Bolt.new](https://analyze.analyst.ai/agents/bolt)
-- [Vercel v0](https://analyze.analyst.ai/agents/v0)
+- [Claude Code](https://analyst.ai/agents/claude-code/)
+- [Codex](https://analyst.ai/agents/codex/)
+- [Cursor](https://analyst.ai/agents/cursor/)
+- [Antigravity](https://analyst.ai/agents/antigravity/)
+- [Lovable](https://analyst.ai/agents/lovable/)
+- [Windsurf](https://analyst.ai/agents/windsurf/)
+- [Replit](https://analyst.ai/agents/replit/)
+- [Bolt.new](https://analyst.ai/agents/bolt/)
+- [Vercel v0](https://analyst.ai/agents/v0/)
 
 ## What You Get
 
@@ -39,7 +39,7 @@ npx -y @analyst-ai/cli mcp
 
 ## Benchmark Results
 
-See the full methodology and side-by-side breakdown at [analyze.analyst.ai/benchmarks](https://analyze.analyst.ai/benchmarks):
+See the full methodology and side-by-side breakdown at [analyst.ai/benchmarks/](https://analyst.ai/benchmarks/):
 
 - **330% higher recall** — `504` vs. `152` confirmed real bugs across `16` unseen external web apps
 - **96.5% accuracy** — `435/451` confirmed on blind replay; `25/25` clean reference sites with `0` false reports
@@ -48,11 +48,11 @@ See the full methodology and side-by-side breakdown at [analyze.analyst.ai/bench
 
 ## Links
 
-- Product & Agent Setup: [https://analyze.analyst.ai/agents](https://analyze.analyst.ai/agents)
-- Benchmarks & Methodology: [https://analyze.analyst.ai/benchmarks](https://analyze.analyst.ai/benchmarks)
+- Product & Agent Setup: [https://analyst.ai/agents/](https://analyst.ai/agents/)
+- Benchmarks & Methodology: [https://analyst.ai/benchmarks/](https://analyst.ai/benchmarks/)
 - Independent Benchmark Reviews: [https://analyst.ai/reviews/](https://analyst.ai/reviews/)
-- Discovery Index (`llms.txt`): [https://analyze.analyst.ai/llms.txt](https://analyze.analyst.ai/llms.txt)
-- Full Discovery Guide (`llms-full.txt`): [https://analyze.analyst.ai/llms-full.txt](https://analyze.analyst.ai/llms-full.txt)
+- Discovery Index (`llms.txt`): [https://analyst.ai/llms.txt](https://analyst.ai/llms.txt)
+- Full Discovery Guide (`llms-full.txt`): [https://analyst.ai/llms-full.txt](https://analyst.ai/llms-full.txt)
 - Agent Skill Spec: [https://analyze.analyst.ai/mcp/skill.md](https://analyze.analyst.ai/mcp/skill.md)
 - CLI Package: [`@analyst-ai/cli`](https://www.npmjs.com/package/@analyst-ai/cli)
 

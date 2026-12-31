@@ -3,7 +3,7 @@
   "name": "ai.analyst/analyst-ai",
   "description": "Live user-perspective testing for web apps, Android .apk builds, and local dev servers. Ranked bugs, screenshots, and fix re-checks with zero test scripts.",
   "version": "1.0.0",
-  "websiteUrl": "https://analyze.analyst.ai/agents",
+  "websiteUrl": "https://analyst.ai/agents/",
   "remotes": [
     {
       "type": "streamable-http",
