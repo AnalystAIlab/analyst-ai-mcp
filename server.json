@@ -1,9 +1,13 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.analyst/analyst-ai",
   "description": "Live user-perspective QA for web, Android .apk, and localhost. Ranked bugs and fix re-checks.",
   "version": "1.0.0",
   "websiteUrl": "https://analyst.ai/agents/",
+  "repository": {
+    "url": "https://github.com/AnalystAIlab/analyst-ai-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
