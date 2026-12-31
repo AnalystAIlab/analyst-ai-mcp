@@ -1,0 +1,6 @@
+startCommand:
+  type: http
+  url: https://analyze.analyst.ai/mcp/auth
+  configSchema:
+    type: object
+    properties: {}
