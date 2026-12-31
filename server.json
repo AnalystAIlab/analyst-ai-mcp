@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "ai.analyst/analyst-ai",
-  "description": "Live user-perspective testing for web apps, Android .apk builds, and local dev servers. Ranked bugs, screenshots, and fix re-checks with zero test scripts.",
+  "description": "Live user-perspective QA for web, Android .apk, and localhost. Ranked bugs and fix re-checks.",
   "version": "1.0.0",
   "websiteUrl": "https://analyst.ai/agents/",
   "remotes": [
