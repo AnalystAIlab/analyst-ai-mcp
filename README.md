@@ -48,6 +48,7 @@ See the full methodology and side-by-side breakdown at [analyst.ai/benchmarks/](
 
 ## Links
 
+- [analyst.ai on Glama](https://glama.ai/mcp/connectors/ai.analyst/analyst-ai)
 - Product & Agent Setup: [https://analyst.ai/agents/](https://analyst.ai/agents/)
 - Benchmarks & Methodology: [https://analyst.ai/benchmarks/](https://analyst.ai/benchmarks/)
 - Independent Benchmark Reviews: [https://analyst.ai/reviews/](https://analyst.ai/reviews/)
