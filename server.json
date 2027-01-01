@@ -13,21 +13,5 @@
       "type": "streamable-http",
       "url": "https://analyze.analyst.ai/mcp/auth"
     }
-  ],
-  "packages": [
-    {
-      "registryType": "npm",
-      "identifier": "@analyst-ai/cli",
-      "version": "0.5.4",
-      "transport": {
-        "type": "stdio"
-      },
-      "packageArguments": [
-        {
-          "type": "positional",
-          "value": "mcp"
-        }
-      ]
-    }
   ]
 }
