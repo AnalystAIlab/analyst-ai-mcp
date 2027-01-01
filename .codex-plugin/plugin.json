@@ -1,0 +1,41 @@
+{
+  "name": "analyst-ai",
+  "version": "1.0.0",
+  "description": "Live user-perspective QA over MCP. Test live websites, Android .apk builds, and localhost dev servers like a new customer, get ranked bugs with screenshot proof, and re-verify fixes directly inside your coding agent.",
+  "author": {
+    "name": "analyst.ai",
+    "email": "info@analyst.ai",
+    "url": "https://analyst.ai"
+  },
+  "homepage": "https://analyst.ai/agents/codex/",
+  "repository": "https://github.com/AnalystAIlab/analyst-ai-mcp",
+  "license": "MIT",
+  "keywords": [
+    "qa",
+    "testing",
+    "e2e",
+    "browser-testing",
+    "android",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp_config.json",
+  "interface": {
+    "displayName": "analyst.ai",
+    "shortDescription": "Live web, Android .apk, and localhost QA with ranked fix briefs",
+    "longDescription": "Outside-the-repo live QA over MCP. AI analysts walk your web app, Android .apk, or local dev server like a first-time user, returning ranked bugs with screenshots and fix briefs, then re-verify fixes.",
+    "developerName": "analyst.ai",
+    "category": "Testing & QA",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://analyst.ai",
+    "privacyPolicyURL": "https://analyst.ai/privacy",
+    "termsOfServiceURL": "https://analyst.ai/terms",
+    "defaultPrompt": [
+      "Use analyst.ai to test my live web app and show the ranked P0/P1 findings.",
+      "Re-verify the bugs I just fixed using analyst.ai check_again.",
+      "Check my local dev server or Android .apk build with analyst.ai."
+    ],
+    "brandColor": "#C04832",
+    "logo": "./assets/logo.png"
+  }
+}
