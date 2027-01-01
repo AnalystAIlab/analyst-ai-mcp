@@ -1,5 +1,7 @@
 # analyst.ai MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-analystailab-analyst-ai-mcp-f761a09e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-analystailab-analyst-ai-mcp-f761a09e)
+
 Live user-perspective QA over MCP. AI analysts use your live web app, Android `.apk` build, or local dev server like a new customer, and return a ranked fix list with screenshots and ready-to-paste fix briefs directly inside your coding agent — with zero test scripts, zero SDK, and zero source-code upload.
 
 > This public repository hosts MCP registry metadata (`server.json`, `smithery.yaml`) and setup documentation only. Documentation and guides live at [analyst.ai/agents/](https://analyst.ai/agents/), and the hosted testing service runs at `https://analyze.analyst.ai/mcp/auth`.
