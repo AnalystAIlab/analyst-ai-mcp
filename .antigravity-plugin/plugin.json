@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "analyst-ai",
+  "displayName": "analyst.ai",
+  "version": "1.0.0",
+  "description": "Live user-perspective QA for web apps, Android builds, and local dev servers over MCP. Ranked bugs, screenshots, and fix re-checks.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use analyst.ai to test https://your-staging-url as a new user and show my credit quote first",
+    "Read the ranked findings from my latest analyst.ai report, fix P0 and P1 bugs, and re-verify",
+    "Check my local dev server or Android .apk build using analyst.ai"
+  ],
+  "author": {
+    "name": "analyst.ai",
+    "url": "https://analyst.ai"
+  },
+  "homepage": "https://analyst.ai/agents/antigravity/",
+  "repository": "https://github.com/AnalystAIlab/analyst-ai-mcp",
+  "license": "MIT",
+  "keywords": [
+    "qa",
+    "testing",
+    "mcp",
+    "e2e",
+    "android",
+    "browser-automation"
+  ]
+}

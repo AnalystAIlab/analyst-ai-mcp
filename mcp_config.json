@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "analyst-ai": {
+      "url": "https://analyze.analyst.ai/mcp/auth",
+      "headers": {
+        "Authorization": "Bearer ${ANALYST_AI_KEY}"
+      },
+      "variables": [
+        {
+          "name": "ANALYST_AI_KEY",
+          "title": "analyst.ai API Key",
+          "description": "Create a key in analyst.ai Settings -> Coding tools (tick 'Let it start tests' to trigger live runs).",
+          "link": "https://analyze.analyst.ai/app/settings"
+        }
+      ]
+    }
+  }
+}
